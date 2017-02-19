@@ -1,5 +1,5 @@
 Welcome to the dandelion wiki!
-![](http://imgur.com/wK8odzG)
+![](http://imgur.com/wK8odzG.png)
 
 Dandelyon is a Disaster Relief, Search and Rescue aid that leverages on low-cost IoT sensors to detect disturbances in the disaster zone. The sensor leverages on [Electron](https://store.particle.io/collections/electron) to communicate to base stations at the Operations and Co-ordination Center. The sensor detects changes in the environment and pushes these data to a DocumentDB backend which can be visualised in Power BI.
 
